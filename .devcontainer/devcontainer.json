@@ -1,0 +1,17 @@
+{
+  "name": "teiko-takehome",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "make setup",
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {
+      "label": "Dashboard",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}
